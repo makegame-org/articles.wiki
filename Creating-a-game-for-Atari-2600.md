@@ -1,10 +1,8 @@
-![screenshot_complete](https://user-images.githubusercontent.com/6953026/173996434-140cb403-493e-4950-907a-75e6a22262a5.png)
-
 You might be wondering why you'd spend time creating a game for a game console released over 40 years ago. Consoles like Atari 2600 have a lot of limitations regarding processing power, visuals and sound. Working with these limitations can make a fun distraction from larger projects and being forced to keep a small scope, use simple graphics and come up with a basic game design can be an interesting challenge.
 
 The guide is written for Windows however the compiler mentioned below is also available for Linux and macOS, emulators are also available for these platforms.
 
-<p align="center"><img src="https://github.com/makegame-org/articles/blob/main/Atari%202600%20files/atari.png">
+<p align="center"><img src="https://user-images.githubusercontent.com/6953026/173996675-eba4cf04-0833-4f86-9cf8-108980fd60f4.png">
 <br><sub>Atari 2600 model by Rusty Hardy</sub></p>
 
 # Introducing Batari BASIC
@@ -27,7 +25,7 @@ There are [many emulators](https://emulation.gametechwiki.com/index.php/Atari_26
 
 In the game you have to hit zombies, use the arrow keys to steer and spacebar to drive.
 
-<p align="center"><img src="https://github.com/makegame-org/articles/blob/main/Atari%202600%20files/screenshot_zombie.png">
+<p align="center"><img src="https://user-images.githubusercontent.com/6953026/173996643-9e315b68-6b90-4f7a-b316-0ac11c009d77.png">
 <br><sub>Zombie Chase sample game</sub></p>
 
 # Your first game
@@ -69,7 +67,7 @@ end
 
 As you might've been able to tell this renders the word `TEST` as the background for our game. If you compile the game now and run it in the emulator you should see the screen shown below. Don't worry if you're having trouble placing the code in the correct order, at the bottom of this guide you'll find the full source code.
 
-<p align="center"><img src="https://github.com/makegame-org/articles/blob/main/Atari%202600%20files/screenshot_test.png">
+<p align="center"><img src="https://user-images.githubusercontent.com/6953026/173996601-c4a572ab-1362-422b-823e-131759c74aeb.png">
 <br><sub>The first result</sub></p>
 
 During gameplay you can redraw the background, add or remove blocks and check for collisions. For now, lets move on by adding a player sprite.
@@ -109,7 +107,7 @@ control_done
 
 The first four lines tell the player position to change by 1 unit each time the joystick changes direction. After each movement it skips to the bottom line, this is because we'd just want to check for one direction to move in and continue the code for performance reasons. `control_done` is a function definition just like `main` however in this case it is merely used to skip over a part of the code.
 
-<p align="center"><img src="https://github.com/makegame-org/articles/blob/main/Atari%202600%20files/screenshot_player.png">
+<p align="center"><img src="https://user-images.githubusercontent.com/6953026/173996541-6b069084-8816-4ef8-913d-ce6b5b56e9c9.png">
 <br><sub>A player sprite that can be moved around</sub></p>
 
 # Adding an item
@@ -146,7 +144,7 @@ The X position is set to `rand&127` which is a random value between 0 and 127. T
 
 If you compile and run your game you should see a background, a player and an item which can be picked up to gain score. This is a really simple example but I hope you're excited enough to continue learning.
 
-<p align="center"><img src="https://github.com/makegame-org/articles/blob/main/Atari%202600%20files/screenshot_complete.png">
+<p align="center"><img src="https://user-images.githubusercontent.com/6953026/173996434-140cb403-493e-4950-907a-75e6a22262a5.png">
 <br><sub>The completed game</sub></p>
 
 # Further reading
@@ -154,3 +152,5 @@ If you compile and run your game you should see a background, a player and an it
 Now that you've made a very basic game you can continue by reading the documentation available [here](https://www.randomterrain.com/atari-2600-memories-batari-basic-commands.html), also check out the sample files packed with Batari BASIC for basic tips and tricks on how to achieve certain functions and effects.
 
 If you want your game to be flashed to an actual Atari 2600 cartridge check out [this link](https://atariage.com/store/index.php?l=product_detail&p=949). You can also check out the game I've made, [Wizards & Dinosaurs](https://kenney.itch.io/wizards-and-dinosaurs)!
+
+Download the [source files](https://github.com/makegame-org/articles/blob/main/Atari%202600%20files/atari_source.zip).
