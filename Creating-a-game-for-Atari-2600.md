@@ -1,0 +1,3 @@
+You might be wondering why you'd spend time creating a game for a game console released over 40 years ago. Consoles like Atari 2600 have a lot of limitations regarding processing power, visuals and sound. Working with these limitations can make a fun distraction from larger projects and being forced to keep a small scope, use simple graphics and come up with a basic game design can be an interesting challenge.
+
+The guide is written for Windows however the compiler mentioned below is also available for Linux and macOS, emulators are also available for these platforms.
