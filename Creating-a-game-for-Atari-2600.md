@@ -153,4 +153,6 @@ Now that you've made a very basic game you can continue by reading the documenta
 
 If you want your game to be flashed to an actual Atari 2600 cartridge check out [this link](https://atariage.com/store/index.php?l=product_detail&p=949). You can also check out the game I've made, [Wizards & Dinosaurs](https://kenney.itch.io/wizards-and-dinosaurs)!
 
-Download the [source files](https://github.com/makegame-org/articles/blob/main/Atari%202600%20files/atari_source.zip).
+# Source
+
+Download the [source files](https://github.com/makegame-org/articles/tree/main/Atari%202600%20files).
