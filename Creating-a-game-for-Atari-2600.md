@@ -2,6 +2,9 @@ You might be wondering why you'd spend time creating a game for a game console r
 
 The guide is written for Windows however the compiler mentioned below is also available for Linux and macOS, emulators are also available for these platforms.
 
+<p align="center"><img src="https://github.com/makegame-org/articles/blob/main/Atari%202600%20files/atari.png">
+<br><sub>Atari 2600 model by Rusty Hardy</sub></p>
+
 # Introducing Batari BASIC
 
 Typically games for these type of consoles would be written using assembly. This can be extremely daunting especially if you aren't experienced with programming or not knowledgeable on computer hardware. Batari BASIC makes it a lot more approachable using an easy to write language which allows you to get a game working almost immediately, not having to worry about low level struggles.
@@ -21,6 +24,9 @@ Among the newly generated files will be a bin file called 'zombie_chase.bas.bin'
 There are [many emulators](https://emulation.gametechwiki.com/index.php/Atari_2600_emulators) availabe for all sorts of devices allowing you to play Atari 2600 games. Personally I'd recommend using Stella which is free and open source, you can grab Stella [here](https://stella-emu.github.io/downloads.html), after installing open it and select the newly created bin file.
 
 In the game you have to hit zombies, use the arrow keys to steer and spacebar to drive.
+
+<p align="center"><img src="https://github.com/makegame-org/articles/blob/main/Atari%202600%20files/screenshot_zombie.png">
+<br><sub>Zombie Chase sample game</sub></p>
 
 # Your first game
 
